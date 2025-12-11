@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.8.2 on win32)" generated="2025-12-04T19:40:43.294257" rpa="false" schemaversion="5">
+<suite id="s1" name="python CANoe" source="D:\pythonProject\python_CANoe">
+<suite id="s1-s1" name="Sandvik Robot" source="D:\pythonProject\python_CANoe\sandvik_robot.robot">
+<test id="s1-s1-t1" name="Drill Efficiency Data Driven" line="5">
+<kw name="Verify Drill Efficiency">
+<kw name="Calculate Drill Efficiency">
+<msg time="2025-12-04T19:40:43.369422" level="FAIL">No keyword with name 'Calculate Drill Efficiency' found.</msg>
+<var>${efficiency}</var>
+<arg>${penetration_rate}</arg>
+<arg>${energy_input}</arg>
+<status status="FAIL" start="2025-12-04T19:40:43.369422" elapsed="0.000000">No keyword with name 'Calculate Drill Efficiency' found.</status>
+</kw>
+<kw name="Should Be Equal As Numbers" owner="BuiltIn">
+<arg>${efficiency}</arg>
+<arg>${expected}</arg>
+<doc>Fails if objects are unequal after converting them to real numbers.</doc>
+<status status="NOT RUN" start="2025-12-04T19:40:43.370512" elapsed="0.000000"/>
+</kw>
+<arg>120</arg>
+<arg>15</arg>
+<arg>8.0</arg>
+<status status="FAIL" start="2025-12-04T19:40:43.364425" elapsed="0.006087">No keyword with name 'Calculate Drill Efficiency' found.</status>
+</kw>
+<kw name="Verify Drill Efficiency">
+<kw name="Calculate Drill Efficiency">
+<msg time="2025-12-04T19:40:43.373531" level="FAIL">No keyword with name 'Calculate Drill Efficiency' found.</msg>
+<var>${efficiency}</var>
+<arg>${penetration_rate}</arg>
+<arg>${energy_input}</arg>
+<status status="FAIL" start="2025-12-04T19:40:43.373531" elapsed="0.000000">No keyword with name 'Calculate Drill Efficiency' found.</status>
+</kw>
+<kw name="Should Be Equal As Numbers" owner="BuiltIn">
+<arg>${efficiency}</arg>
+<arg>${expected}</arg>
+<doc>Fails if objects are unequal after converting them to real numbers.</doc>
+<status status="NOT RUN" start="2025-12-04T19:40:43.373531" elapsed="0.000000"/>
+</kw>
+<arg>200</arg>
+<arg>25</arg>
+<arg>8.0</arg>
+<status status="FAIL" start="2025-12-04T19:40:43.371533" elapsed="0.001998">No keyword with name 'Calculate Drill Efficiency' found.</status>
+</kw>
+<kw name="Verify Drill Efficiency">
+<kw name="Calculate Drill Efficiency">
+<msg time="2025-12-04T19:40:43.376531" level="FAIL">No keyword with name 'Calculate Drill Efficiency' found.</msg>
+<var>${efficiency}</var>
+<arg>${penetration_rate}</arg>
+<arg>${energy_input}</arg>
+<status status="FAIL" start="2025-12-04T19:40:43.376531" elapsed="0.000000">No keyword with name 'Calculate Drill Efficiency' found.</status>
+</kw>
+<kw name="Should Be Equal As Numbers" owner="BuiltIn">
+<arg>${efficiency}</arg>
+<arg>${expected}</arg>
+<doc>Fails if objects are unequal after converting them to real numbers.</doc>
+<status status="NOT RUN" start="2025-12-04T19:40:43.376531" elapsed="0.000000"/>
+</kw>
+<arg>90</arg>
+<arg>10</arg>
+<arg>9.0</arg>
+<status status="FAIL" start="2025-12-04T19:40:43.374535" elapsed="0.001996">No keyword with name 'Calculate Drill Efficiency' found.</status>
+</kw>
+<status status="FAIL" start="2025-12-04T19:40:43.362425" elapsed="0.015108">Several failures occurred:
+
+1) No keyword with name 'Calculate Drill Efficiency' found.
+
+2) No keyword with name 'Calculate Drill Efficiency' found.
+
+3) No keyword with name 'Calculate Drill Efficiency' found.</status>
+</test>
+<status status="FAIL" start="2025-12-04T19:40:43.357423" elapsed="0.022113"/>
+</suite>
+<status status="FAIL" start="2025-12-04T19:40:43.302257" elapsed="0.080278"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="python CANoe" id="s1" pass="0" fail="1" skip="0">python CANoe</stat>
+<stat name="Sandvik Robot" id="s1-s1" pass="0" fail="1" skip="0">python CANoe.Sandvik Robot</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2025-12-04T19:40:43.051352" level="ERROR">Error in file 'D:\pythonProject\python_CANoe\mapvalidation.robot' on line 8: Non-existing setting '${}'.</msg>
+<msg time="2025-12-04T19:40:43.360423" level="ERROR">Error in file 'D:\pythonProject\python_CANoe\sandvik_robot.robot' on line 2: Library 'sandvik_utils.py' does not exist.</msg>
+</errors>
+</robot>
