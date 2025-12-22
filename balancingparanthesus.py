@@ -24,7 +24,9 @@ def isbalanced(expr):
         return True
 
 
-expr= "[{1+2}+3]"
-print(isbalanced(expr))
+if __name__ == '__main__':
+
+    expr= "[{1+2}+3"
+    print(isbalanced(expr))
 
 

@@ -16,5 +16,5 @@ def findFloor(arr , x):
 
 if __name__ == '__main__':
     arr=[10,20,30,30,40,50,60]
-    x=30
+    x=20
     print(findFloor(arr, x))

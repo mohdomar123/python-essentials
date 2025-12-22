@@ -14,7 +14,7 @@ def binarysearch(l,x):
 
 if __name__ == '__main__':
     l=[1,7,8,9,10,11]
-    x=1
+    x=10
     result=binarysearch(l,x)
 
     if result!=-1:

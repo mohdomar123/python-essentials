@@ -21,6 +21,6 @@ def first_n_primes(n):
     return primes
 
 if __name__ == '__main__':
-    n=50
-    primes=first_n_primes(50)
+    n=50 # run for first 50 prime numbers
+    primes=first_n_primes(n)
     print(primes)

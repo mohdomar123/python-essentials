@@ -12,13 +12,15 @@ def binarysearch(l,x):
             low = mid+1
         else:
             high = mid-1
+    return -1
 
 def first_occurence(n,l):
     n=len(l)
+
     for i in range(n):
         if (l[i] == x):
             return i
-
+    return -1
 
 
 if __name__ == '__main__':

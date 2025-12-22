@@ -1,4 +1,4 @@
-def is_anagram(str1,str2):
+def is_anagram(str1:str,str2:str)->bool:
 
     if len(str1) != len(str2):
         return False
@@ -22,5 +22,5 @@ def is_anagram(str1,str2):
     return True
 
 if __name__ == '__main__':
-    print(is_anagram("listen","silent"))
+    print(is_anagram("listen","boss"))
 
